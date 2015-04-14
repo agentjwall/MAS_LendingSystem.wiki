@@ -5,6 +5,7 @@ We will lay out the consumer/banker network using the Watts Beta Small World mod
 Citation: 
 > The European Physical Journal B - Condensed Matter and Complex Systems, 2000, Volume 13, Number 3, Page 547
 A. Barrat, M. Weigt
+
 > [Link](http://link.springer.com/article/10.1007%2Fs100510050067?LI=true#)
 
 [Watts Beta Small World Generator](http://repast.sourceforge.net/docs/api/repast_simphony/repast/simphony/context/space/graph/WattsBetaSmallWorldGenerator.html) 
